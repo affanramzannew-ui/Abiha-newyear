@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027 ✨</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Noto+Nastaliq+Urdu:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-void: #070510;
+      --purple-glow: #7c3aed;
+      --blue-glow: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background: radial-gradient(circle at 20% 15%, rgba(109, 40, 217, 0.28), transparent 45%),
+                  radial-gradient(circle at 85% 80%, rgba(37, 99, 235, 0.24), transparent 50%),
+                  var(--bg-void);
+      color: #f8fafc;
+      font-family: "Coolvetica", "Plus Jakarta Sans", sans-serif;
+      overflow-x: hidden;
+    }
+    .font-script {
+      font-family: "Snell Roundhand", "Alex Brush", cursive;
+    }
+    .font-urdu {
+      font-family: "Noto Nastaliq Urdu", serif;
+      line-height: 2.35;
+      direction: rtl;
+    }
+    .text-gradient {
+      background: linear-gradient(120deg, #e9d5ff 0%, #93c5fd 55%, #c4b5fd 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .glass-card {
+      background: rgba(15, 11, 34, 0.72);
+      border: 1px solid rgba(167, 139, 250, 0.24);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), inset 0 0 32px rgba(99, 102, 241, 0.12);
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideLeft {
+      from { opacity: 0; transform: translateX(34px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes slideRight {
+      from { opacity: 0; transform: translateX(-34px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes zoomIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes zoomOut {
+      from { opacity: 0; transform: scale(1.12); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .page { display: none; }
+    .page.active { display: block; }
+    .anim-fade { animation: fadeInUp 0.85s ease both; }
+    .anim-left { animation: slideLeft 0.8s ease both; }
+    .anim-right { animation: slideRight 0.8s ease both; }
+    .anim-zoom-in { animation: zoomIn 0.85s ease both; }
+    .anim-zoom-out { animation: zoomOut 0.9s ease both; }
+    .dot.active {
+      width: 28px;
+      background: linear-gradient(90deg, #a855f7, #3b82f6);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="starfield" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+  <canvas id="confetti" class="fixed inset-0 w-full h-full pointer-events-none z-20"></canvas>
+
+  <main class="relative z-10 min-h-dvh flex flex-col items-center justify-center px-4 py-10">
+    <!-- PAGE 1: Welcome -->
+    <section id="page-1" class="page active w-full max-w-2xl">
+      <div class="glass-card rounded-3xl p-7 sm:p-11 text-center anim-zoom-in">
+        <p class="text-xs uppercase tracking-[0.28em] text-purple-300/85 mb-3">A Quiet Corner As 2026 Ends</p>
+        <h1 class="font-script text-5xl sm:text-7xl text-gradient mb-4">Abiha Affan</h1>
+        <p class="anim-fade text-slate-200 text-base sm:text-lg leading-relaxed max-w-xl mx-auto mb-6">
+          Before the clock turns to a brand-new year, pause here for a moment. Someone built this space only to remind you how deeply you matter—my most important person, the calm in my noise, and the best chapter of my life.
+        </p>
+        <button onclick="goToPage(2)" class="anim-zoom-out inline-flex items-center gap-2 rounded-full px-7 py-3 text-sm font-semibold bg-gradient-to-r from-purple-600 to-blue-600 hover:brightness-110 transition">
+          Step Into 2027 →
+        </button>
+      </div>
+    </section>
+
+    <!-- PAGE 2: From Muhammad Affan -->
+    <section id="page-2" class="page w-full max-w-2xl">
+      <div class="glass-card rounded-3xl p-7 sm:p-11 text-center anim-left">
+        <p class="text-xs uppercase tracking-[0.26em] text-blue-300/85 mb-2">1 Year Together • Entering 2027</p>
+        <h2 class="font-script text-4xl sm:text-6xl text-gradient mb-4">From Muhammad Affan</h2>
+        <p class="anim-right text-slate-200 text-base sm:text-lg leading-relaxed mb-5">
+          This little world is from <strong class="text-purple-200">Muhammad Affan</strong> to <strong class="text-blue-200">Abiha Affan</strong>. We walked through an entire year side by side, and now we are stepping into 2k27 together—still choosing each other, still grateful, still stronger than before.
+        </p>
+        <div class="grid grid-cols-2 gap-3 max-w-md mx-auto mb-7 text-sm">
+          <div class="rounded-2xl bg-purple-950/50 border border-purple-400/25 p-3">
+            <div class="text-purple-300 text-xs">Our Milestone</div>
+            <div class="text-lg font-semibold">1 Year Complete</div>
+          </div>
+          <div class="rounded-2xl bg-blue-950/50 border border-blue-400/25 p-3">
+            <div class="text-blue-300 text-xs">Next Chapter</div>
+            <div class="text-lg font-semibold">2k27 Together</div>
+          </div>
+        </div>
+        <div class="flex justify-center gap-3">
+          <button onclick="goToPage(1)" class="rounded-full px-5 py-2.5 text-sm border border-purple-300/30 text-purple-100">← Back</button>
+          <button onclick="goToPage(3)" class="rounded-full px-7 py-2.5 text-sm font-semibold bg-gradient-to-r from-purple-600 to-blue-600">Our Year →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: 1 Year Completion -->
+    <section id="page-3" class="page w-full max-w-3xl">
+      <div class="glass-card rounded-3xl p-7 sm:p-11 anim-right">
+        <p class="text-xs uppercase tracking-[0.26em] text-purple-300/85 text-center mb-2">365 Days Of Us</p>
+        <h2 class="font-script text-4xl sm:text-6xl text-gradient text-center mb-6">One Beautiful Year</h2>
+        <div class="space-y-4 text-slate-200 text-sm sm:text-base leading-relaxed max-h-[54vh] overflow-y-auto pr-2">
+          <p class="anim-fade">
+            Completing one full year with you feels like one of the greatest blessings Allah Subhanahu wa Ta'ala has written in my story. Twelve months of conversations that healed my tired days, laughter that stayed with me long after we stopped talking, and a quiet sense of belonging that I never knew existed until you came into my life.
+          </p>
+          <p class="anim-left">
+            This past year was not just about counting dates—it was about learning the softness in your heart, respecting the strength in your mind, and realizing how rare it is to find someone whose presence brings real peace. Even when life got loud or heavy, you remained my safe place, the person I trusted first, and the reason my days felt meaningful.
+          </p>
+          <p class="anim-right">
+            Every season we crossed in 2026 taught me what loyalty truly looks like: staying gentle, showing up consistently, protecting each other's dignity, and turning every ordinary moment into a memory worth keeping. Reaching this one-year milestone together makes me prouder than words can explain.
+          </p>
+        </div>
+        <div class="flex justify-center gap-3 mt-7">
+          <button onclick="goToPage(2)" class="rounded-full px-5 py-2.5 text-sm border border-purple-300/30 text-purple-100">← Back</button>
+          <button onclick="goToPage(4)" class="rounded-full px-7 py-2.5 text-sm font-semibold bg-gradient-to-r from-purple-600 to-blue-600">Happy New Year →</button>
+        </div>
+      </div>
+    </section>
+    <!-- PAGE 4: Happy New Year 2027 Together -->
+    <section id="page-4" class="page w-full max-w-3xl">
+      <div class="glass-card rounded-3xl p-7 sm:p-11 anim-zoom-in">
+        <p class="text-xs uppercase tracking-[0.26em] text-blue-300/85 text-center mb-2">Welcome To 2k27</p>
+        <h2 class="font-script text-4xl sm:text-6xl text-gradient text-center mb-6">Happy New Year 2027</h2>
+        <div class="space-y-4 text-slate-200 text-sm sm:text-base leading-relaxed max-h-[54vh] overflow-y-auto pr-2">
+          <p class="anim-fade">
+            Happy New Year 2027, my dearest Abiha Affan. Stepping into a brand-new year is always a chance to dream bigger and leave old worries behind—but stepping into 2k27 with you by my side makes every single day ahead feel brighter, calmer, and full of promise.
+          </p>
+          <p class="anim-left">
+            Last year gave us memories I will treasure forever, and this new year is a blank canvas waiting for us to fill with even more patience, respect, growth, and laughter. I do not just want to count years with you; I want to build a future where our bond keeps deepening, where we support each other's ambitions, and where every challenge only brings us closer together.
+          </p>
+          <p class="anim-right">
+            May 2027 be kind to your heart, gentle on your mind, and generous with your dreams. No matter what this year brings, know that you never have to walk through it alone. Here is to another year of us—choosing loyalty, protecting our peace, and turning every tomorrow into something beautiful.
+          </p>
+        </div>
+        <div class="flex justify-center gap-3 mt-7">
+          <button onclick="goToPage(3)" class="rounded-full px-5 py-2.5 text-sm border border-purple-300/30 text-purple-100">← Back</button>
+          <button onclick="goToPage(5)" class="rounded-full px-7 py-2.5 text-sm font-semibold bg-gradient-to-r from-purple-600 to-blue-600">Duas For 2027 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: Duas for 2027 -->
+    <section id="page-5" class="page w-full max-w-3xl">
+      <div class="glass-card rounded-3xl p-7 sm:p-11 anim-zoom-out">
+        <p class="text-xs uppercase tracking-[0.26em] text-purple-300/85 text-center mb-2">Sincere Prayers As 2k27 Begins</p>
+        <h2 class="font-script text-4xl sm:text-6xl text-gradient text-center mb-3">My Duas For Us</h2>
+        <p class="text-slate-300 text-center text-sm sm:text-base mb-7">Every prayer I make for 2027 has your name woven into it.</p>
+        <div class="grid sm:grid-cols-2 gap-4 text-left">
+          <div class="anim-left rounded-2xl p-5 bg-purple-950/45 border border-purple-400/25">
+            <h3 class="font-semibold text-purple-200 mb-1.5">1. Your Peace &amp; Protection</h3>
+            <p class="text-sm text-slate-200 leading-relaxed">Ya Allah, keep Abiha safe in every step of 2027. Grant her strong health, unshakeable peace of mind, and guard her from every evil eye and hidden harm.</p>
+          </div>
+          <div class="anim-right rounded-2xl p-5 bg-blue-950/45 border border-blue-400/25">
+            <h3 class="font-semibold text-blue-200 mb-1.5">2. Barakah In Our Bond</h3>
+            <p class="text-sm text-slate-200 leading-relaxed">Ya Rabb, fill our bond with halal love, understanding, loyalty, and mercy—guiding us smoothly toward a blessed future together.</p>
+          </div>
+          <div class="anim-fade rounded-2xl p-5 bg-indigo-950/50 border border-indigo-400/25">
+            <h3 class="font-semibold text-indigo-200 mb-1.5">3. Success In Your Goals</h3>
+            <p class="text-sm text-slate-200 leading-relaxed">Open doors of khair, clarity, and honor for every dream and goal you chase in 2027, rewarding your hard work beyond your expectations.</p>
+          </div>
+          <div class="anim-zoom-in rounded-2xl p-5 bg-violet-950/45 border border-violet-400/25">
+            <h3 class="font-semibold text-violet-200 mb-1.5">4. Endless Gratitude</h3>
+            <p class="text-sm text-slate-200 leading-relaxed">May every tear in this new year be a tear of gratitude, and may we look back at the end of 2027 thanking Allah for how far we came together.</p>
+          </div>
+        </div>
+        <div class="flex justify-center gap-3 mt-7">
+          <button onclick="goToPage(4)" class="rounded-full px-5 py-2.5 text-sm border border-purple-300/30 text-purple-100">← Back</button>
+          <button onclick="goToPage(6)" class="rounded-full px-7 py-2.5 text-sm font-semibold bg-gradient-to-r from-purple-600 to-blue-600">Final Page →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 6: Thank You & Urdu Poetry -->
+    <section id="page-6" class="page w-full max-w-2xl">
+      <div class="glass-card rounded-3xl p-7 sm:p-11 text-center anim-zoom-in">
+        <p class="text-xs uppercase tracking-[0.26em] text-purple-300/85 mb-2">Here's To 2027 &amp; Always</p>
+        <h2 class="font-script text-4xl sm:text-6xl text-gradient mb-4">Thank You, Abiha</h2>
+        <p class="anim-fade text-slate-200 text-sm sm:text-base leading-relaxed mb-7">
+          Thank you for making the past year unforgettable and for stepping into 2k27 with me. You will always be my most important person—today, through every season of this new year, and always.
+        </p>
+        <div class="rounded-2xl p-6 bg-gradient-to-b from-purple-950/65 to-blue-950/55 border border-purple-300/25 mb-7">
+          <p class="font-urdu text-xl sm:text-2xl text-purple-100">
+            تیری صورت میں ہے عالم میں بہاروں کو ثبات<br />
+            تیری آنکھوں کے سوا دنیا میں رکھا کیا ہے<br />
+            تو جو مل جائے تو تقدیر نگوں ہو جائے<br />
+            یوں نہ تھا، میں نے فقط چاہا تھا یوں ہو جائے
+          </p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <button onclick="goToPage(5)" class="rounded-full px-5 py-2.5 text-sm border border-purple-300/30 text-purple-100">← Back</button>
+          <button onclick="launchConfetti()" class="rounded-full px-6 py-2.5 text-sm font-semibold bg-gradient-to-r from-purple-600 to-blue-600">Celebrate 2027 ✨</button>
+          <button onclick="goToPage(1)" class="rounded-full px-5 py-2.5 text-sm border border-blue-300/30 text-blue-100">Start Again</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Progress Dots -->
+    <div id="dots" class="flex items-center gap-2 mt-8 z-10">
+      <span class="dot active h-2 w-2 rounded-full bg-purple-400/40 transition-all duration-300 cursor-pointer" onclick="goToPage(1)"></span>
+      <span class="dot h-2 w-2 rounded-full bg-purple-400/40 transition-all duration-300 cursor-pointer" onclick="goToPage(2)"></span>
+      <span class="dot h-2 w-2 rounded-full bg-purple-400/40 transition-all duration-300 cursor-pointer" onclick="goToPage(3)"></span>
+      <span class="dot h-2 w-2 rounded-full bg-purple-400/40 transition-all duration-300 cursor-pointer" onclick="goToPage(4)"></span>
+      <span class="dot h-2 w-2 rounded-full bg-purple-400/40 transition-all duration-300 cursor-pointer" onclick="goToPage(5)"></span>
+      <span class="dot h-2 w-2 rounded-full bg-purple-400/40 transition-all duration-300 cursor-pointer" onclick="goToPage(6)"></span>
+    </div>
+  </main>
+
+  <script>
+    function goToPage(num) {
+      document.querySelectorAll(".page").forEach((el) => el.classList.remove("active"));
+      const target = document.getElementById("page-" + num);
+      if (target) {
+        target.classList.add("active");
+        target.querySelectorAll("[class*='anim-']").forEach((node) => {
+          node.style.animation = "none";
+          void node.offsetHeight;
+          node.style.animation = "";
+        });
+        document.querySelectorAll("#dots .dot").forEach((d, i) => {
+          d.classList.toggle("active", i === num - 1);
+        });
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        if (num === 6) launchConfetti();
+      }
+    }
+
+    const starCanvas = document.getElementById("starfield");
+    const sCtx = starCanvas.getContext("2d");
+    let stars = [];
+
+    function resizeStars() {
+      starCanvas.width = window.innerWidth;
+      starCanvas.height = window.innerHeight;
+      stars = Array.from({ length: 110 }, () => ({
+        x: Math.random() * starCanvas.width,
+        y: Math.random() * starCanvas.height,
+        r: Math.random() * 1.8 + 0.4,
+        a: Math.random(),
+        da: (Math.random() * 0.02 + 0.005) * (Math.random() < 0.5 ? 1 : -1)
+      }));
+    }
+
+    function animateStars() {
+      sCtx.clearRect(0, 0, starCanvas.width, starCanvas.height);
+      for (const st of stars) {
+        st.a += st.da;
+        if (st.a <= 0.1 || st.a >= 1) st.da *= -1;
+        sCtx.beginPath();
+        sCtx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+        sCtx.fillStyle = `rgba(216, 180, 254, ${st.a})`;
+        sCtx.fill();
+      }
+      requestAnimationFrame(animateStars);
+    }
+
+    const confettiCanvas = document.getElementById("confetti");
+    const cCtx = confettiCanvas.getContext("2d");
+    let pieces = [];
+    let animating = false;
+
+    function launchConfetti() {
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+      const colors = ["#a855f7", "#3b82f6", "#e9d5ff", "#93c5fd", "#c084fc"];
+      pieces = Array.from({ length: 100 }, () => ({
+        x: Math.random() * confettiCanvas.width,
+        y: Math.random() * -confettiCanvas.height * 0.5,
+        w: Math.random() * 8 + 4,
+        h: Math.random() * 5 + 3,
+        vy: Math.random() * 3 + 2,
+        vx: (Math.random() - 0.5) * 2,
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.15,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        life: 1
+      }));
+      if (!animating) {
+        animating = true;
+        stepConfetti();
+      }
+    }
+
+    function stepConfetti() {
+      cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      for (const p of pieces) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.rot += p.vrot;
+        if (p.y > confettiCanvas.height * 0.8) p.life -= 0.03;
+        cCtx.save();
+        cCtx.translate(p.x, p.y);
+        cCtx.rotate(p.rot);
+        cCtx.globalAlpha = Math.max(0, p.life);
+        cCtx.fillStyle = p.color;
+        cCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        cCtx.restore();
+      }
+      pieces = pieces.filter((p) => p.life > 0 && p.y < confettiCanvas.height + 30);
+      if (pieces.length > 0) {
+        requestAnimationFrame(stepConfetti);
+      } else {
+        animating = false;
+      }
+    }
+
+    window.addEventListener("resize", () => {
+      resizeStars();
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    });
+
+    resizeStars();
+    animateStars();
+  </script>
+</body>
+</html>
